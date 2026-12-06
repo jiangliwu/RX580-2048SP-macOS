@@ -69,4 +69,4 @@ make tools
 ## Credits & License
 
 - Built on [Acidanthera Lilu](https://github.com/acidanthera/Lilu) and `MacKernelSDK`.
-- Licensed under the BSD 3-Clause License — see [LICENSE](LICENSE).
+- Licensed under the MIT License — see [LICENSE](LICENSE).

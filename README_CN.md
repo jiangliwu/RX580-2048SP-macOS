@@ -69,4 +69,4 @@ make tools
 ## 致谢与协议
 
 - 基于 [Acidanthera Lilu](https://github.com/acidanthera/Lilu) 与 `MacKernelSDK` 构建。
-- 采用 BSD 3-Clause 协议开源，详见 [LICENSE](LICENSE)。
+- 采用 MIT 协议开源，详见 [LICENSE](LICENSE)。
