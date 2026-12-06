@@ -1,0 +1,7 @@
+build/
+*.o
+*.kext/
+*.zip
+*.sha256
+.DS_Store
+._*
